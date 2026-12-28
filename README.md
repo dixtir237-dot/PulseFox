@@ -23,8 +23,7 @@
 
 <h2 align="center">💬 Зв'язок</h2>
 <p align="center">
-  <a href="https://t.me/Vhknowngroup"><img src="assets/tg-channel.png" alt="Telegram-канал" width="44%"></a>
-  <a href="https://t.me/statuebbot"><img src="assets/tg-bot.png" alt="Telegram-бот" width="44%"></a>
+  <a href="https://t.me/Vhknown"><img src="assets/telegram.png" alt="@Vhknown у Telegram" width="70%"></a>
 </p>
 <p align="center">Розробник: <b>Vhknown</b></p>
 
@@ -37,5 +36,5 @@
 
 Відповіді можуть бути помилковими. Використовуйте для навчання та самоперевірки, а не там, де підказки заборонені.
 
-SHA-256: `bda06054d387dfc7d6c924fee0fd4afbd3391d9a171eb0ae11a31bdfce1342a8`
+SHA-256: `dcae0ca1362c063f431e0d5d2eb34a739788b2a2cf63018d333daeb6a3be4316`
 </details>
