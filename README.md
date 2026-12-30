@@ -1,7 +1,7 @@
 <p align="center"><img src="assets/banner.png" alt="PulseFox - помічник для навчання на екрані" width="100%"></p>
 
 <p align="center">
-  <a href="download/PulseFox-6.4.2.apk?raw=true"><img src="assets/download.png" alt="Завантажити APK, версія 6.4.2, Android 8.0+" width="80%"></a>
+  <a href="download/PulseFox-6.5.0.apk?raw=true"><img src="assets/download.png" alt="Завантажити APK, версія 6.5.0, Android 8.0+" width="80%"></a>
 </p>
 
 <h3 align="center">Кружечок поверх інших програм: читає завдання з екрана<br>та обводить правильний варіант</h3>
@@ -36,5 +36,5 @@
 
 Відповіді можуть бути помилковими. Використовуйте для навчання та самоперевірки, а не там, де підказки заборонені.
 
-SHA-256: `2cb97f28f6c7ed7746d573fc349c8e0549601634d4b727c93fb3e851484723b7`
+SHA-256: `1623ea7096500584eb3bb81e06da35f2ac65d9f8ae4f71cd25f3195b157ca83a`
 </details>
